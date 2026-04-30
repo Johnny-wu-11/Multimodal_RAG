@@ -1,0 +1,8 @@
+chromadb
+torch
+sentence-transformers
+openai
+networkx
+Pillow
+einops
+timm

@@ -1,0 +1,9 @@
+torch
+transformers
+chromadb
+Pillow
+einops
+timm
+numpy
+# 如果你还用了其他的包，请补充在这里
+# 注意：不需要写 marker，因为如果对方只是帮你跑建库和检索，可以不装 marker

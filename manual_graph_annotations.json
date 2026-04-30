@@ -1,0 +1,19 @@
+{
+  "_notes": [
+    "这是跨页证据图 demo 的手工标注入口。",
+    "请直接使用数据库里的真实 ID，例如 clip_paper_chunk_12、clip_paper__page_1_Figure_2.jpeg、clip_paper_table_1。",
+    "same_section 填同一节里需要显式连边的 text chunk 组。",
+    "cross_refs 填正文 -> 图/表 的引用关系。",
+    "caption_bindings 填图/表 -> caption text chunk 的绑定关系。"
+  ],
+  "clip_paper": {
+    "same_section": [],
+    "cross_refs": [],
+    "caption_bindings": []
+  },
+  "yolo_paper": {
+    "same_section": [],
+    "cross_refs": [],
+    "caption_bindings": []
+  }
+}

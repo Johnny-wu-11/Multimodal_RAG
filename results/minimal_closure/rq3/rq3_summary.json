@@ -1,0 +1,62 @@
+{
+  "hop_ablation": {
+    "vector_only": {
+      "count": 7,
+      "recall_at_10": 0.35714285714285715,
+      "hit_at_10": 0.7142857142857143,
+      "mrr_at_10": 0.4571428571428572,
+      "graph_used_rate": 0.0,
+      "avg_graph_candidates": 0.0
+    },
+    "hop_1_all_edges": {
+      "count": 7,
+      "recall_at_10": 0.35714285714285715,
+      "hit_at_10": 0.7142857142857143,
+      "mrr_at_10": 0.4571428571428572,
+      "graph_used_rate": 0.8571428571428571,
+      "avg_graph_candidates": 7.571428571428571
+    },
+    "hop_2_all_edges": {
+      "count": 7,
+      "recall_at_10": 0.35714285714285715,
+      "hit_at_10": 0.7142857142857143,
+      "mrr_at_10": 0.4404761904761905,
+      "graph_used_rate": 0.8571428571428571,
+      "avg_graph_candidates": 11.857142857142858
+    }
+  },
+  "edge_ablation": {
+    "all_edges": {
+      "count": 7,
+      "recall_at_10": 0.35714285714285715,
+      "hit_at_10": 0.7142857142857143,
+      "mrr_at_10": 0.4571428571428572,
+      "graph_used_rate": 0.8571428571428571,
+      "avg_graph_candidates": 7.571428571428571
+    },
+    "caption_only": {
+      "count": 7,
+      "recall_at_10": 0.35714285714285715,
+      "hit_at_10": 0.7142857142857143,
+      "mrr_at_10": 0.4571428571428572,
+      "graph_used_rate": 0.7142857142857143,
+      "avg_graph_candidates": 1.8571428571428572
+    },
+    "same_section_only": {
+      "count": 7,
+      "recall_at_10": 0.35714285714285715,
+      "hit_at_10": 0.7142857142857143,
+      "mrr_at_10": 0.4571428571428572,
+      "graph_used_rate": 0.5714285714285714,
+      "avg_graph_candidates": 2.2857142857142856
+    },
+    "cross_ref_only": {
+      "count": 7,
+      "recall_at_10": 0.35714285714285715,
+      "hit_at_10": 0.7142857142857143,
+      "mrr_at_10": 0.4571428571428572,
+      "graph_used_rate": 0.8571428571428571,
+      "avg_graph_candidates": 5.285714285714286
+    }
+  }
+}

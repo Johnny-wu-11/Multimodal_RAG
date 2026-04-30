@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv*/
+venv/
+
+# Model / package caches
+.cache/
+.tmp/
+
+# Large local data
+data/
+marker_output/
+rag_database/
+rag_database.zip
+evidence_graph.pkl
+evidence_graph_index.json
+
+# Generated outputs
+results/ppt_review_thumbnails/
+results/ppt_latest_review_thumbnails/
+results/ppt_v2_export/
+results/ppt_review_contact_sheet.jpg
+results/ppt_latest_review_contact_sheet.jpg
+
+# Office temp files
+~$*
+
+# OS / editor
+.DS_Store
+Thumbs.db

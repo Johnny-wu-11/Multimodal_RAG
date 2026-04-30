@@ -1,0 +1,193 @@
+﻿Question_ID,Question_Type,Route,Routing_Source,Fallback,Graph_Used,Reference,Generated,LLM_Score
+FACT_001,fact,text-factual,rule,0,0,"It features a Cedar & Patchouli Blend, is gentle on sensitive skin, and provides 24-Hour Odor Protection.","The retrieved evidence does **not contain any information** about the *Oak Aluminum-Free Deodorant, Mountain Sage 2‑Pack*, including its features or protection duration.
+
+Therefore, **the evidence is insufficient to answer this question**.",1
+FACT_002,fact,text-factual,rule,0,0,Putting quotes around the text or number improves recognition performance.,"The retrieved evidence is **insufficient** to answer this question.
+
+None of the provided sources discuss the effect of **putting quotation marks around text or numbers** on OCR recognition performance. While the evidence covers OCR pipelines (e.g., LayoutLM using Tesseract OCR, token bounding boxes, and document understanding tasks), it does **not analyze or report** how quotation marks influence OCR accuracy, error rates, tokenization, or recognition outcomes in OCR datasets.
+
+Therefore, based strictly on the retrieved evidence, no conclusion can be drawn about the effect of quotes on OCR recognition.",1
+FACT_003,fact,text-factual,rule,0,0,They investigated the Delta pH-dependent accumulation mechanism.,"The retrieved evidence is **insufficient** to answer this question.  
+
+None of the provided sources mention **Yamaguchi et al. (1991)** or describe an **accumulation mechanism** investigated in that study. Therefore, based solely on the retrieved evidence, the specific type of accumulation mechanism cannot be determined.",1
+FACT_004,fact,text-factual,rule,0,0,The KL term is weighted by a factor of ~10^-6.,"According to the paper, to obtain high‑fidelity reconstructions the KL regularization is applied with a **very small weight**, specifically:
+
+- **The KL term is weighted by a factor of approximately \(10^{-6}\).**
+
+This low weighting is used to regularize the latent space toward a standard normal distribution while avoiding degradation of reconstruction quality.",5
+FACT_005,fact,text-factual,rule,0,0,Chenglin Wu is the CEO of DeepWisdom and he initiated the MetaGPT framework.,"According to the retrieved evidence from the *MetaGPT Agent Framework* paper, **Chenglin Wu** is **the CEO of DeepWisdom**. He **initiated MetaGPT**, an **open-source LLM-based multi-agent framework**, and also made the most significant code contributions to it while advising the project.",5
+FACT_006,fact,text-factual,rule,0,0,Because of the availability of large labeled data sets and powerful computational resources.,"The retrieved evidence does **not** include a self-driving paper or any statement explaining why the adoption of CNNs has recently exploded in relation to large labeled datasets. Therefore, based on the provided evidence, **there is insufficient information to answer this question**.",1
+FACT_007,fact,text-factual,rule,0,0,Each intermediate represents the belief of the network of the most likely structure at that block.,"According to the AlphaFold paper, **each intermediate in the Evoformer block represents the network’s current belief of the most likely protein structure at that block**.  
+
+Specifically, when interpreting the network, the authors note that each intermediate structure along the Evoformer (and recycling) trajectory “represents the belief of the network of the most likely structure at that block,” showing how the model incrementally refines its structural hypothesis as it progresses through the blocks.",5
+FACT_008,fact,text-factual,rule,0,0,It achieves a low false positive rate of 4.39%.,"The retrieved evidence is **insufficient** to answer this question.
+
+None of the provided papers or tables mention **GPTScan**, nor do they report a **false positive rate for GPTScan on Top200 logic vulnerabilities**. The available evidence discusses other tools (e.g., Slither, Securify, SmartCheck, Solhint) and their false positive rates, but not GPTScan or the specified Top200 logic vulnerabilities benchmark.",1
+VISUAL_001,visual,visual-chart,rule,0,0,Figure 11 illustrates the MS and Al network architecture for fraud detection.,"Based on the retrieved evidence from the **Alipay Fraud Detection** paper, **Figure 11** illustrates:
+
+- **The relationship between model performance and the dimensionality of the learned user node embeddings**.
+
+Specifically, as stated in the caption:
+
+> **“Figure 11: Performance versus the dimensions of the learned user node embeddings.”**
+
+This figure is part of a **hyperparameter sensitivity analysis**, where the authors evaluate how changing the embedding dimension affects fraud detection performance (using Dataset 1, as referenced in the surrounding text). No additional details about specific metrics or numerical values are provided in the retrieved evidence.",1
+VISUAL_002,visual,visual-chart,rule,0,0,Picture 7 displays the 3D protein folding structure visualization.,"Based on the retrieved evidence, **Open access Picture 7 in the AlphaFold paper shows the list of authors**.
+
+The image (_page_0_Picture_7.jpeg) displays the full author roster for the AlphaFold study, including John Jumper, Richard Evans, Alexander Pritzel, Tim Green, Michael Figurnov, Olaf Ronneberger, Kathryn Tunyasuyunakool, Russ Bates, Augustin Žídek, and many others, with affiliations indicated by superscripts, and Demis Hassabis listed as a corresponding author.
+
+No additional figures, experimental results, or visual data are shown in this picture according to the provided evidence.",1
+VISUAL_003,visual,visual-chart,rule,0,0,Picture 28 shows visual instruction tuning chat examples and image reasoning.,"Based on the retrieved evidence, **Picture 28 in the LLaVA Visual Instruction Tuning paper presents an example of a visual instruction-following task**.
+
+Specifically, Picture 28 illustrates a prompt where the model is instructed to:
+
+- **“Compose an engaging travel blog post about my trip to this place”**,  
+- while **highlighting the beautiful sceneries**,  
+- **joyful experiences**, and  
+- **including possible anecdotes**,  
+
+with the instruction grounded in the accompanying images (Picture 28 and Picture 29).
+
+No additional details about the specific location or scene shown in the image are provided in the evidence, so the example is best characterized as a **multimodal instruction that combines images with a creative, descriptive writing task (travel blogging)**.",2
+VISUAL_004,visual,visual-chart,rule,0,0,Figure 2 compares different prompt methods including thought-action reasoning trajectories.,"The ReAct Prompt Method **Figure 2** shows a **performance comparison of different prompting methods** evaluated on two benchmarks:
+
+- **HotpotQA**, measured by **Exact Match (EM)**
+- **FEVER**, measured by **Accuracy (Acc)**
+
+The figure compares the following prompt methods:
+
+- Standard
+- CoT (Chain-of-Thought)
+- CoT-SC (Self-Consistency)
+- Act
+- ReAct
+- CoT-SC → ReAct
+- ReAct → CoT-SC  
+- Supervised State-of-the-Art (SoTA)
+
+Thus, Figure 2 compares how different reasoning-and-action prompting strategies perform relative to each other on HotpotQA and FEVER.",5
+VISUAL_005,visual,visual-chart,rule,0,0,Figure 0 demonstrates segmentation results across various dataset examples.,"Based on the retrieved evidence from the Segment Anything (SAM) paper, **Figure 0 (page 2)** demonstrates **example images from the newly introduced SA‑1B dataset with overlaid segmentation masks**.
+
+Specifically, the figure shows that:
+
+- **SA‑1B contains 11 million diverse, high‑resolution images**.
+- The dataset includes **1.1 billion high‑quality segmentation masks**.
+- **All masks were generated fully automatically by SAM**.
+- The masks are reported to be of **high quality and diversity**, as verified by human ratings and experiments.
+- Images are **grouped by the number of masks per image** for visualization, with **approximately 100 masks per image on average**.
+
+Thus, the dataset Figure 0 demonstrates the **scale, diversity, and quality of the SA‑1B dataset and the automatic mask annotations produced by SAM**.",5
+VISUAL_006,visual,visual-chart,rule,0,0,Figure 4 provides a graphical abstract summarizing the deep learning approach for antibiotics.,"The retrieved evidence is **insufficient to determine the specific content** of Graphical Abstract Figure 4 in the *Deep Learning Antibiotics* paper.
+
+The available evidence only labels Figure 4 as the **“Graphical Abstract”** and provides the image file reference, but **does not include a textual description or explanation** of what the figure represents. Without an accompanying caption or narrative describing the elements of the graphical abstract, its meaning cannot be inferred from the evidence alone.",2
+VISUAL_007,visual,visual-chart,rule,0,0,Picture 14 illustrates the RDD lineage graph for fault recovery.,"Based on the retrieved evidence, **Picture 14 (Figure 5)** in the Spark paper illustrates **how Spark computes job stages**, not a failure event itself.
+
+Specifically, the figure shows:
+
+- **RDDs as boxes**, with **partitions as shaded rectangles**.
+- **Wide dependencies** define **stage boundaries**, while **narrow transformations are pipelined within a stage**.
+- **Cached (in‑memory) RDD partitions** are shown in black.
+- In the example, **Stage 1’s output RDD is already in RAM**, so Spark can directly execute **Stage 2 and then Stage 3** without recomputing earlier stages.
+
+In terms of **fault tolerance**, the figure **implicitly reflects Spark’s resilience mechanism**:  
+- Spark structures computation into stages based on dependencies, and  
+- **Cached RDDs allow recomputation to be avoided**, which is a key part of Spark’s fault‑tolerant design.
+
+However, **the figure itself does not explicitly depict a failure or recovery scenario** (such as recomputation after a node crash). Therefore, based strictly on the evidence, **Picture 14 illustrates stage-based execution and reuse of in-memory RDDs, rather than an explicit fault-recovery process**.",2
+VISUAL_008,visual,visual-chart,rule,0,0,Picture 10 shows the tracking and previous relocalization process.,"The evidence indicates that **Picture 10 shows the relocalization process in ORB‑SLAM Monocular**.
+
+Specifically, it illustrates results from **previous relocalization experiments**, demonstrating that the system can:
+
+- **Relocalize the camera within an existing map**,  
+- Do so from **very different viewpoints**, and  
+- Remain **robust under challenging conditions**, such as **moderate dynamic changes** (and, as referenced together with Fig. 8, even severe scale changes and dynamic objects).
+
+Thus, the process shown is **ORB‑SLAM’s global relocalization capability**, where the system successfully recovers camera pose after tracking is lost by recognizing places in the map under difficult visual conditions.",4
+TABLE_001,table,table-lookup,rule,0,0,ISNsa 达到了 80.2% 的准确率。,根据提供的表格（clip_paper_table_17），**ISNsa 在 2500 公里空间误差阈值下的准确率为 80.2%**。,5
+TABLE_002,table,table-lookup,rule,0,0,Linear Probe CLIP 在性别上达到了最高的 96.5 分。,根据提供的证据，在**人口属性预测任务**对比表（clip_paper_table_3）中，**Linear Probe CLIP 在性别预测上的得分为 96.5**。,5
+TABLE_003,table,table-lookup,rule,0,0,"包括了 ByteNet, GNMT, 和 ConvS2S 模型。","根据当前提供的检索证据，**无法回答该问题**。
+
+原因是：  
+在所有给定的表格与文本证据中，**没有任何一项涉及英德（EN-DE）机器翻译任务或 BLEU 分数对比**，也未出现经典机器翻译模型（如 Transformer、RNNsearch、ConvS2S 等）的相关表格。因此，证据不足以确定该表格中包含了哪些经典模型。
+
+**结论：证据不足，无法确定表格中包含的经典机器翻译模型。**",2
+TABLE_004,table,table-lookup,rule,0,0,性能比值的平均值为 2.18。,"根据表 4 的数据，当 **PAS 开启（PAS:Yes）** 时有两种配置，其性能比值的平均值分别为：
+
+- **PCWR: Yes, PAS: Yes**：平均 **2.17:1**  
+- **PCWR: No, PAS: Yes**：平均 **2.18:1**
+
+因此，当 PAS 开启时，性能比值的平均水平约为 **2.17–2.18（约 2.1 左右）**，其中最高的平均值为 **2.18:1**（PCWR 未开启）。",4
+TABLE_005,table,table-lookup,rule,0,0,减小 f 会使模型性能显著提升，改善图像质量。,"证据不足，无法回答该问题。
+
+在给定的检索证据中，虽然 **29_Latent_Diffusion_Models_table_15** 涉及参数 **f**（下采样因子），其他表格也报告了 **FID**、**IS** 等生成质量指标，但**没有任何表格或文本同时比较不同 f 取值下的 R-FID 指标变化**，也未明确给出“减小 f 时 R-FID 如何变化”的实验结果或结论。
+
+因此，基于当前证据，无法判断当 **f 减小** 时，**涵盖 R-FID 的生成指标将如何变化**。",1
+TABLE_006,table,table-lookup,rule,0,0,Append 和 Replace 方法普遍优于 Vanilla 设置。,根据表格分析结果，**Append** 和 **Replace** 这两种处理方法**普遍优于基础的 Vanilla 设置**，在多数模型和中英双向任务中都能显著提升 **CSI-Match** 指标表现。,5
+TABLE_007,table,table-lookup,rule,0,0,可执行性得分最高达到了 4.0。,根据 **Table 3（11_MetaGPT_Agent_Framework_table_3）** 的数据，在 **配置 4 个代理且四类角色（Engineer、Product、Architect、Project）齐全** 的情况下，MetaGPT 的 **可执行性（Executability）得分最高为 4.0**。,5
+CP_001,cross_page,cross-page,rule,0,1,"The intermediate beliefs iteratively refine the structure, resulting in the final 3D protein visualization shown in Picture 7.","The evidence is **insufficient** to explain the relationship.
+
+From the retrieved material:
+
+- The **Evoformer belief network structure** is described and visualized in **Fig. 3** of the AlphaFold paper, which shows:
+  - The Evoformer block,
+  - Pair representations as directed edges in a graph,
+  - Triangle multiplicative updates and triangle self-attention,
+  - And the structure module with invariant point attention.
+
+- However, **“AlphaFold Open access Picture 7” (_page_0_Picture_7.jpeg_)** does **not** depict the Evoformer or any belief network structure. The retrieved image contains only the **author list and publication metadata**, with no architectural diagrams or explanatory content.
+
+Because Picture 7 does not visualize the Evoformer or related network components, there is no evidence to support an explanation of how the Evoformer belief network structure relates to that image.",1
+CP_002,cross_page,cross-page,rule,0,1,Figure 2 outlines the reasoning and acting trajectory used by the model to process detailed product info like the deodorant.,"The evidence is **insufficient** to establish a relationship.
+
+- **Figure 2 (ReAct Prompt Method)** from *ReAct: Reasoning and Acting* reports **quantitative performance results** (e.g., EM on HotpotQA and accuracy on FEVER) comparing prompting methods such as Standard, CoT, Act, and ReAct. It does **not** include task descriptions or concrete examples of product-oriented interactions.
+- The retrieved evidence does **not contain any product examples**, such as *Oak Aluminum-Free Deodorant*, nor does it describe how ReAct operates in a shopping or product-selection context.
+- While the paper mentions **WebShop experiments** elsewhere (Table 6 prompts), no figures or text in the provided evidence link Figure 2’s results to specific product examples.
+
+Therefore, based solely on the retrieved evidence, we cannot explain how Figure 2 relates to product examples like the Oak Aluminum-Free Deodorant.",1
+CP_003,cross_page,cross-page,rule,0,1,Both instances demonstrate how specific prompt tuning or text priors can significantly enhance zero-shot or probe accuracy.,"The retrieved evidence supports **only one side of the comparison**.
+
+- **Linear Probe CLIP gender prediction performance:**  
+  Table evidence (clip_paper_table_3) reports that **Linear Probe CLIP achieves 96.5% accuracy on gender prediction**, which is the strongest result among the compared models (FairFace 94.2%, Zero-Shot CLIP 95.9%, Linear Probe Instagram 93.2%). This indicates that supervised linear probing on CLIP features yields very strong gender classification performance.
+
+- **OCR quotes preprocessing trick:**  
+  The retrieved evidence **does not describe any “OCR quotes preprocessing trick,” nor its methodology or quantitative impact**. While CLIP is noted to learn OCR-related capabilities during pre-training (Figure 2 context), no preprocessing technique involving OCR quotes is explained or evaluated.
+
+**Conclusion:**  
+A direct comparison cannot be made. The evidence is sufficient to state that Linear Probe CLIP achieves **96.5% gender prediction accuracy**, but it is **insufficient to assess or compare this against an OCR quotes preprocessing trick**, as no such trick is documented in the retrieved materials.",2
+CP_004,cross_page,cross-page,rule,0,0,Balancing the KL regularization allows the model to maintain high generation quality and low R-FID scores.,"The retrieved evidence is **insufficient** to establish a relationship between **weighting the KL term by a factor of ~10⁻⁶** and **generation quality measured by R-FID** in Latent Diffusion Models.
+
+What the evidence **does show**:
+- Table 8 from *Latent Diffusion Models* reports **R-FID values for models using KL encoding** versus VQ-based encoders.
+- KL-encoded models, particularly with **low downsampling factor f**, achieve very strong generation quality. The best reported result is:
+  - **f = 2, KL encoding, c = 2 → R-FID = 0.086**, the lowest in the table.
+- Overall trends indicate that **lower f and KL encoding correlate with improved R-FID**.
+
+What the evidence **does not show**:
+- There is **no explicit mention** in the retrieved text, tables, or figures of **weighting the KL term by ~10⁻⁶**.
+- No ablation or comparison is provided that varies the **KL loss weight** and reports corresponding **R-FID changes**.
+
+Therefore, while KL-based latent diffusion models can achieve excellent R-FID scores, the retrieved evidence does **not** support a specific conclusion about how **scaling the KL term by ~10⁻⁶** affects generation quality.",2
+CP_005,cross_page,table-lookup,rule,0,0,"The architecture enables the PAS module to optimize collision detection, resulting in the 2.18 performance multiplier.","The retrieved evidence is **insufficient** to answer this question.
+
+While **Table 4** from *Learning to Shoot STG* shows that enabling **PAS without PCWR** yields the **highest average performance ratio (2.18:1)**, **no retrieved text or figure description explains the STG shooting architecture itself**, nor does it describe **Figure 0** or how architectural components support this performance boost.
+
+Without architectural details or an explanation tied to Figure 0, the evidence does not support a causal or mechanistic explanation of *how* the STG shooting architecture enables the observed improvement when PAS is enabled without PCWR.",2
+CP_006,cross_page,cross-page,rule,0,0,"Figure 4 visually summarizes the biological mechanisms, including the pH-dependent drug accumulation described in the text.","The retrieved evidence is **insufficient** to describe how a *“ΔpH‑dependent accumulation”* text aligns with **Figure 4 (Graphical Abstract)** from the *Deep Learning Antibiotics* paper.
+
+**Reasoning based on evidence:**
+- The only available material for Figure 4 is the **graphical abstract image itself**, without any accompanying caption or explanatory text describing ΔpH‑dependent accumulation.
+- No retrieved text passages mention **ΔpH**, **pH‑dependent accumulation**, or explicitly explain a mechanism that can be aligned to the graphical abstract.
+- Other figures (e.g., supplementary figures on halicin activity) describe antibacterial killing dynamics, but they do **not reference ΔpH‑dependent accumulation** or connect directly to Figure 4.
+
+Because the textual description needed for comparison is missing from the retrieved evidence, a precise alignment cannot be established without inventing details, which is disallowed by the rules.",2
+CP_007,cross_page,cross-page,rule,0,0,"The framework designed by Chenglin Wu focuses on multi-role collaboration, which is proven effective by the 4.0 score when using 4 agents.","The retrieved evidence does **not establish a direct correlation** between **Chenglin Wu initiating (or authoring) the MetaGPT framework** and a **“4.0 executable score.”**
+
+What the evidence does show:
+
+- **Chenglin Wu** is identified as the **corresponding author** of the MetaGPT paper (Figure 1 context), indicating authorship and leadership, but **no evaluative claim links his initiation to specific quantitative results**.
+- In **Table 1 (MetaGPT vs. ChatDev)**, MetaGPT’s **Executability score is 3.75**, not 4.0.
+- In **Table 4 (multi-agent task performance)**, MetaGPT achieves **task scores of 4 on most tasks** with an **average score of 3.9**, but these are **overall task ratings**, not explicitly labeled as “executable score.”
+- None of the tables or text attribute these scores to the action of a specific individual (e.g., Chenglin Wu) or discuss author-level causality.
+
+**Conclusion:**  
+Based on the retrieved evidence, there is **insufficient evidence** to correlate Chenglin Wu initiating the MetaGPT framework with a **4.0 executable score**. The available data reports MetaGPT’s performance metrics but does not connect them causally or explicitly to Chenglin Wu’s role beyond authorship.",1

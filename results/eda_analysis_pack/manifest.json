@@ -1,0 +1,13 @@
+{
+  "output_dir": "F:\\Multimodal-RAG-Project\\results\\eda_analysis_pack",
+  "figures": [
+    "e2e_score_by_type.png",
+    "fact_case_breakdown.png",
+    "gold_evidence_modality_mix.png",
+    "graph_structure_distribution.png",
+    "question_type_distribution.png",
+    "questions_per_paper.png",
+    "rq2_recall_by_type.png"
+  ],
+  "summary": "eda_summary.md"
+}

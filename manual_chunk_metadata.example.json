@@ -1,0 +1,21 @@
+{
+  "example_paper_name": {
+    "0": {
+      "page_num": 1,
+      "type": "text",
+      "section_path": "1 Introduction",
+      "caption": "",
+      "ref_ids": []
+    },
+    "1": {
+      "page_num": 2,
+      "type": "figure",
+      "section_path": "3 Experiments",
+      "caption": "Figure 2. Overall pipeline.",
+      "ref_ids": [
+        "Figure 2",
+        "Table 1"
+      ]
+    }
+  }
+}
